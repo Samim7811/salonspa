@@ -1,11 +1,1 @@
-import type { Metadata } from "next";
-import "./globals.css";
-
-export const metadata: Metadata = {
-  title: "Your Spa | Beauty, Relaxation & Confidence",
-  description: "Discover a more beautiful you with personalized salon and spa experiences.",
-};
-
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
-}
+import type {Metadata} from "next";import "./globals.css";export const metadata:Metadata={title:"Your Spa | Salon & Wellness",description:"Beauty, relaxation and confidence."};export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
